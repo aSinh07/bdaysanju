@@ -1,0 +1,26 @@
+HAPPY BIRTHDAY BABE! — 21-PAGE SCRAPBOOK (READY FOR GITHUB PAGES)
+==================================================================
+
+WHAT'S INSIDE
+  - Personalized for Sanjana & Aman (December 7) with "Happy Birthday Babe!"
+  - Cupid's bow & arrow intro -> heart locket opens -> revealed first page
+  - All 21 photos in exact sequence (photos/01.jpg to photos/21.jpg), zero cropping
+  - 21-page 3D flip book with washi tape, scrubber dots & Auto-Play memory reel
+  - Full 21-photo draggable corkboard memory wall & zoom lightbox (1 / 21)
+  - 3 interactive Gold-Foil Scratch-Off Birthday Vouchers (mouse & touch)
+  - Reasons I Love You jar & interactive blow-out birthday cake
+  - Night-Sky Wish Lanterns (write a wish & watch it glow into the stars)
+  - Crimson Wax-Sealed Envelope ("A♥S") that cracks open to reveal Aman's letter
+  - Spinning Mini Vinyl Record Player + built-in romantic soundtrack + gentle SFX
+
+CUSTOMIZE ANYTHING (OPTIONAL)
+  Open js/config.js to edit captions, vouchers, reasons, or the letter.
+  To use a custom MP3 song instead of the built-in piano soundtrack:
+    1. Put your file in music/ (e.g. music/our-song.mp3)
+    2. Change  music: "music/our-song.mp3"  in js/config.js
+
+DEPLOY TO GITHUB PAGES
+  1. Upload everything INSIDE the "birthday-album" folder
+     (index.html, .nojekyll, css/, js/, photos/, music/) to your repo root.
+  2. Go to Settings -> Pages -> Deploy from a branch -> main / (root) -> Save.
+  3. Share your live link: https://<your-username>.github.io/<repo-name>/

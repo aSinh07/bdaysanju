@@ -1,0 +1,5 @@
+A built-in romantic felt-piano & music-box track (our-song.wav) is already included!
+To use your own favourite MP3 song instead:
+1. Put your file in this 'music' folder (e.g. our-song.mp3)
+2. Open js/config.js and change:
+     music: "music/our-song.mp3",
